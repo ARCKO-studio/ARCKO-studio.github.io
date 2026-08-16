@@ -1,0 +1,9 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.arckostudio.pixelclicker",
+        "sha256_cert_fingerprints": ["DB:AF:7A:AE:5A:C4:2C:B9:F9:D0:1E:92:89:A8:EC:C2:8D:44:DC:68:5E:94:D4:FE:25:40:92:03:79:B5:0D:3B"]
+      }
+    }]
+
