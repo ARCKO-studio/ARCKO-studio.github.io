@@ -3,7 +3,7 @@
       "target": {
         "namespace": "android_app",
         "package_name": "com.arckostudio.pixelclicker",
-        "sha256_cert_fingerprints": ["C2:B5:53:F6:BB:96:CD:5F:DE:81:AE:1B:6A:36:65:A1:9F:31:F4:24:1B:FF:7D:FD:66:9E:BF:E6:45:5C:B4:1B' "DB:AF:7A:AE:5A:C4:2C:B9:F9:D0:1E:92:89:A8:EC:C2:8D:44:DC:68:5E:94:D4:FE:25:40:92:03:79:B5:0D:3B"]
+        "sha256_cert_fingerprints": ["C2:B5:53:F6:BB:96:CD:5F:DE:81:AE:1B:6A:36:65:A1:9F:31:F4:24:1B:FF:7D:FD:66:9E:BF:E6:45:5C:B4:1B", "DB:AF:7A:AE:5A:C4:2C:B9:F9:D0:1E:92:89:A8:EC:C2:8D:44:DC:68:5E:94:D4:FE:25:40:92:03:79:B5:0D:3B"]
       }
     }]
 
