@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suppression de compte Pièce par Pièce</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<style>
+  :root { --bg: #fbfbfd; --fg: #1d2030; --muted: #5b6075; --line: #dfe2ec; --accent: #b5603a; --soft: #f7ede2;
+    --font-head: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif; --font-body: "Literata", Georgia, "Times New Roman", serif; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #14161f; --fg: #e8eaf4; --muted: #a0a5bd; --line: #2c3042; --accent: #e8a07c; --soft: #1d2030; color-scheme: dark; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 17px; line-height: 1.65; padding-inline: 16px; padding-block: 40px 72px; }
+  main { max-width: 42rem; margin-inline: auto; }
+  h1, h2 { font-family: var(--font-head); text-wrap: balance; line-height: 1.2; }
+  h1 { font-size: clamp(2rem, 6vw, 2.75rem); font-weight: 800; margin: 0 0 8px; letter-spacing: -0.01em; }
+  h2 { font-size: 1.3rem; font-weight: 700; margin: 2.4rem 0 0.5rem; }
+  p, ul, ol { margin: 0 0 1rem; } ul, ol { padding-left: 1.25rem; } li { margin-bottom: 0.4rem; }
+  .meta { font-family: var(--font-head); color: var(--muted); font-size: 0.95rem; margin: 0 0 2rem; }
+  .lead { font-size: 1.1rem; border-left: 3px solid var(--accent); padding-left: 16px; margin-bottom: 2rem; }
+  .table-wrap { overflow-x: auto; margin-bottom: 1rem; border: 1px solid var(--line); border-radius: 8px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+  th { font-family: var(--font-head); font-weight: 700; background: var(--soft); } tr:last-child td { border-bottom: 0; }
+  strong { font-weight: 600; } .contact { font-family: var(--font-head); font-weight: 700; user-select: all; }
+  a { color: var(--accent); }
+  nav.pages { font-family: var(--font-head); font-size: 0.95rem; display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 0 0 2rem; }
+  nav.pages a { color: var(--muted); text-decoration: none; }
+  nav.pages a[aria-current="page"] { color: var(--fg); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+  footer { font-family: var(--font-head); font-size: 0.9rem; color: var(--muted); border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 1rem; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<nav class="pages" aria-label="Pages légales de Pièce par Pièce"><a href="regles-de-confidentialite.html">Confidentialité</a> <a href="suppression-compte.html" aria-current="page">Suppression du compte</a></nav>
+<h1>Supprimer ton compte Pièce par Pièce</h1>
+<p class="meta">Application Android Pièce par Pièce (com.arckostudio.pieceparpiece), éditée par ARCKO Studio.</p>
+<p class="lead">Le compte n'est utile que pour le classement mondial. Tu peux le supprimer à tout moment, directement dans le jeu ou en nous écrivant.</p>
+
+<h2>Depuis le jeu</h2>
+<ol>
+<li>Ouvre Pièce par Pièce.</li>
+<li>Touche la roue dentée pour ouvrir les <strong>Réglages</strong>.</li>
+<li>Dans le cadre <strong>Compte Google</strong>, touche <strong>« Supprimer mon compte »</strong> et confirme.</li>
+</ol>
+<p>La suppression est immédiate.</p>
+
+<h2>Sans l'application</h2>
+<p>Écris à <span class="contact">arckocontactpro@gmail.com</span> depuis l'adresse de ton compte Google, avec l'objet « Suppression de compte Pièce par Pièce » et ton pseudo. Nous supprimons ton compte sous 30 jours au plus et nous te le confirmons par e-mail.</p>
+
+<h2>Ce qui est supprimé</h2>
+<ul>
+<li>Ton compte de connexion (Firebase Authentication) ;</li>
+<li>ta ligne du classement mondial : pseudo, niveau, étoiles et trophées.</li>
+</ul>
+
+<h2>Ce qui reste</h2>
+<ul>
+<li>Ta partie enregistrée sur ton téléphone (progression, pièces, réglages) : elle n'est jamais envoyée chez nous. Elle s'efface si tu désinstalles le jeu ou si tu touches « Réinitialiser la progression ».</li>
+<li>Un achat « Supprimer les pubs » reste attaché à ton compte Google Play, géré par Google.</li>
+</ul>
+
+<footer>Pièce par Pièce · ARCKO Studio · <a href="mailto:arckocontactpro@gmail.com">arckocontactpro@gmail.com</a></footer>
+</main>
+</body>
+</html>

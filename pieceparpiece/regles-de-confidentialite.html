@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confidentialité Pièce par Pièce</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<style>
+  :root { --bg: #fbfbfd; --fg: #1d2030; --muted: #5b6075; --line: #dfe2ec; --accent: #b5603a; --soft: #f7ede2;
+    --font-head: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif; --font-body: "Literata", Georgia, "Times New Roman", serif; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #14161f; --fg: #e8eaf4; --muted: #a0a5bd; --line: #2c3042; --accent: #e8a07c; --soft: #1d2030; color-scheme: dark; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 17px; line-height: 1.65; padding-inline: 16px; padding-block: 40px 72px; }
+  main { max-width: 42rem; margin-inline: auto; }
+  h1, h2 { font-family: var(--font-head); text-wrap: balance; line-height: 1.2; }
+  h1 { font-size: clamp(2rem, 6vw, 2.75rem); font-weight: 800; margin: 0 0 8px; letter-spacing: -0.01em; }
+  h2 { font-size: 1.3rem; font-weight: 700; margin: 2.4rem 0 0.5rem; }
+  p, ul, ol { margin: 0 0 1rem; } ul, ol { padding-left: 1.25rem; } li { margin-bottom: 0.4rem; }
+  .meta { font-family: var(--font-head); color: var(--muted); font-size: 0.95rem; margin: 0 0 2rem; }
+  .lead { font-size: 1.1rem; border-left: 3px solid var(--accent); padding-left: 16px; margin-bottom: 2rem; }
+  .table-wrap { overflow-x: auto; margin-bottom: 1rem; border: 1px solid var(--line); border-radius: 8px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+  th { font-family: var(--font-head); font-weight: 700; background: var(--soft); } tr:last-child td { border-bottom: 0; }
+  strong { font-weight: 600; } .contact { font-family: var(--font-head); font-weight: 700; user-select: all; }
+  a { color: var(--accent); }
+  nav.pages { font-family: var(--font-head); font-size: 0.95rem; display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 0 0 2rem; }
+  nav.pages a { color: var(--muted); text-decoration: none; }
+  nav.pages a[aria-current="page"] { color: var(--fg); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+  footer { font-family: var(--font-head); font-size: 0.9rem; color: var(--muted); border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 1rem; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<nav class="pages" aria-label="Pages légales de Pièce par Pièce"><a href="regles-de-confidentialite.html" aria-current="page">Confidentialité</a> <a href="suppression-compte.html">Suppression du compte</a></nav>
+<h1>Politique de confidentialité de Pièce par Pièce</h1>
+<p class="meta">Application Android Pièce par Pièce, éditée par ARCKO Studio. Dernière mise à jour : 30 novembre 2026.</p>
+<p class="lead">Pièce par Pièce est un jeu de rangement gratuit, financé par la publicité et par un achat facultatif « Supprimer les pubs ». Le jeu fonctionne sans compte. Si tu choisis de te connecter avec Google, quelques informations de jeu sont enregistrées pour le classement mondial. Cette page explique quelles données sont utilisées, pourquoi, et comment garder la main dessus.</p>
+
+<h2>Qui est responsable de tes données</h2>
+<p>ARCKO Studio, éditeur de l'application Pièce par Pièce (identifiant <strong>com.arckostudio.pieceparpiece</strong>). Pour toute question sur tes données, écris à <span class="contact">arckocontactpro@gmail.com</span>.</p>
+
+<h2>Les données utilisées par le jeu</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Donnée</th><th>À quoi elle sert</th><th>Visible par les autres joueurs</th></tr></thead>
+<tbody>
+<tr><td>Compte Google : identifiant, adresse e-mail, nom (via Firebase Authentication), seulement si tu te connectes</td><td>Te connecter et te reconnaître d'une session à l'autre.</td><td>Non. L'adresse e-mail et le nom de ton compte Google ne sont jamais affichés.</td></tr>
+<tr><td>Pseudo choisi dans le jeu</td><td>T'identifier dans le classement mondial.</td><td>Oui</td></tr>
+<tr><td>Niveau atteint, nombre d'étoiles et nombre de trophées dorés</td><td>Alimenter le classement mondial.</td><td>Oui</td></tr>
+<tr><td>Progression, pièces de monnaie, améliorations, boosters, album d'autocollants, trophées, réglages</td><td>Reprendre ta partie. Ces données restent sur ton téléphone.</td><td>Non</td></tr>
+</tbody></table></div>
+<p>Les pièces de monnaie du jeu se gagnent uniquement en jouant. Elles ne s'achètent pas avec de l'argent réel.</p>
+
+<h2>Publicités</h2>
+<p>Pièce par Pièce affiche des publicités fournies par <strong>Google AdMob</strong> :</p>
+<ul>
+<li>une bannière en bas de l'écran ;</li>
+<li>des vidéos récompensées, uniquement si tu choisis de les regarder (passer une pièce, doubler tes gains).</li>
+</ul>
+<p>Les annonces demandées par le jeu sont réglées pour être adaptées à tous les publics et non personnalisées. Pour les afficher, mesurer leur efficacité et lutter contre la fraude, Google AdMob peut collecter l'identifiant publicitaire de ton appareil, des informations techniques (modèle, version d'Android, langue, réseau), ton adresse IP (qui donne une position approximative) et tes interactions avec les publicités.</p>
+<p>ARCKO Studio ne reçoit pas ces données personnelles, seulement des statistiques globales (nombre de publicités affichées, revenus). Google les traite selon ses propres règles : <a href="https://policies.google.com/technologies/partner-sites">comment Google utilise les données des applis partenaires</a>.</p>
+
+<h2>Ton consentement</h2>
+<p>Si tu te trouves dans l'Espace économique européen, au Royaume-Uni ou en Suisse, l'application te demande ton choix au premier lancement, avec un message de consentement fourni par Google. Tu peux changer d'avis à tout moment : ouvre les <strong>Réglages</strong> du jeu puis touche <strong>« Pubs : mes choix »</strong>.</p>
+<p>Tu peux aussi limiter la publicité sur tout ton téléphone, ou réinitialiser ton identifiant publicitaire, dans les réglages Android : <strong>Paramètres → Google → Annonces</strong> (ou <strong>Paramètres → Confidentialité → Annonces</strong> selon le téléphone).</p>
+
+<h2>Achat « Supprimer les pubs »</h2>
+<p>Cet achat facultatif est traité entièrement par <strong>Google Play</strong>. ARCKO Studio ne reçoit jamais tes coordonnées de paiement : le jeu sait seulement si l'achat a été fait, pour retirer les publicités.</p>
+
+<h2>Pourquoi nous utilisons ces données</h2>
+<ul>
+<li>Les données de compte et de classement servent à te fournir le classement mondial, que tu choisis d'utiliser en te connectant.</li>
+<li>Les publicités et la lutte contre la fraude reposent sur l'intérêt légitime d'ARCKO Studio à financer le jeu, et sur ton consentement lorsque la loi l'exige.</li>
+</ul>
+
+<h2>Ce que l'application ne fait pas</h2>
+<ul>
+<li>Elle ne lit ni tes contacts, ni ta position GPS précise, ni tes photos, ni ton micro.</li>
+<li>Elle ne vend pas tes données.</li>
+</ul>
+
+<h2>Où sont stockées les données</h2>
+<p>Les données du compte et du classement sont hébergées par Google, avec les services Firebase (Authentication et Cloud Firestore). Les publicités sont gérées par Google AdMob et les achats par Google Play. Google agit comme prestataire technique et peut traiter ces données hors de l'Union européenne, notamment aux États-Unis, avec les garanties prévues par le RGPD. Conditions de Firebase : <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
+
+<h2>Combien de temps elles sont conservées</h2>
+<p>Tes données de classement sont conservées tant que ton compte existe. Quand tu supprimes ton compte, elles sont supprimées. Les données publicitaires sont conservées par Google selon ses propres règles.</p>
+
+<h2>Tes droits</h2>
+<p>Tu peux demander à tout moment l'accès à tes données, leur correction, leur suppression, leur export, ou t'opposer à leur utilisation, en écrivant à <span class="contact">arckocontactpro@gmail.com</span>. Pour supprimer ton compte, suis la page <a href="suppression-compte.html">Suppression du compte</a>. Tu peux aussi adresser une réclamation à la CNIL (<a href="https://www.cnil.fr">cnil.fr</a>).</p>
+
+<h2>Enfants</h2>
+<p>Pièce par Pièce s'adresse aux joueurs de 13 ans et plus. Le jeu ne collecte pas sciemment de données personnelles d'enfants de moins de 13 ans. Si tu penses qu'un enfant nous a transmis des données, écris-nous et nous les supprimerons.</p>
+
+<h2>Modifications</h2>
+<p>Cette politique peut évoluer avec le jeu. La date de mise à jour en haut de la page indique la dernière version.</p>
+
+<footer>Pièce par Pièce · ARCKO Studio · <a href="mailto:arckocontactpro@gmail.com">arckocontactpro@gmail.com</a></footer>
+</main>
+</body>
+</html>
