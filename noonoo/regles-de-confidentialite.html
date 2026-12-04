@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confidentialité NooNoo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<style>
+  :root { --bg: #fbfbfd; --fg: #1d2030; --muted: #5b6075; --line: #dfe2ec; --accent: #3D6E27; --soft: #E4F2D8;
+    --font-head: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif; --font-body: "Literata", Georgia, "Times New Roman", serif; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #14161f; --fg: #e8eaf4; --muted: #a0a5bd; --line: #2c3042; --accent: #8fd06a; --soft: #1d2030; color-scheme: dark; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 17px; line-height: 1.65; padding-inline: 16px; padding-block: 40px 72px; }
+  main { max-width: 42rem; margin-inline: auto; }
+  h1, h2 { font-family: var(--font-head); text-wrap: balance; line-height: 1.2; }
+  h1 { font-size: clamp(2rem, 6vw, 2.75rem); font-weight: 800; margin: 0 0 8px; letter-spacing: -0.01em; }
+  h2 { font-size: 1.3rem; font-weight: 700; margin: 2.4rem 0 0.5rem; }
+  p, ul, ol { margin: 0 0 1rem; } ul, ol { padding-left: 1.25rem; } li { margin-bottom: 0.4rem; }
+  .meta { font-family: var(--font-head); color: var(--muted); font-size: 0.95rem; margin: 0 0 2rem; }
+  .lead { font-size: 1.1rem; border-left: 3px solid var(--accent); padding-left: 16px; margin-bottom: 2rem; }
+  .table-wrap { overflow-x: auto; margin-bottom: 1rem; border: 1px solid var(--line); border-radius: 8px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+  th { font-family: var(--font-head); font-weight: 700; background: var(--soft); } tr:last-child td { border-bottom: 0; }
+  strong { font-weight: 600; } .contact { font-family: var(--font-head); font-weight: 700; user-select: all; }
+  a { color: var(--accent); }
+  nav.pages { font-family: var(--font-head); font-size: 0.95rem; display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 0 0 2rem; }
+  nav.pages a { color: var(--muted); text-decoration: none; }
+  nav.pages a[aria-current="page"] { color: var(--fg); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+  footer { font-family: var(--font-head); font-size: 0.9rem; color: var(--muted); border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 1rem; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<nav class="pages" aria-label="Pages légales de NooNoo"><a href="regles-de-confidentialite.html" aria-current="page">Confidentialité</a> <a href="suppression-compte.html">Suppression du compte</a></nav>
+<h1>Politique de confidentialité de NooNoo</h1>
+<p class="meta">Application Android NooNoo, le réseau des MAM et Assmat, éditée par ARCKO Studio. Dernière mise à jour : 4 décembre 2026.</p>
+<p class="lead">NooNoo est un réseau professionnel gratuit pour les assistantes maternelles et les maisons d'assistantes maternelles (MAM) : entraide locale, matériel, rendez-vous, documents, remplacements et projets communs. L'application ne contient pas de publicité. Cette page explique quelles données sont utilisées, pourquoi, et comment garder la main dessus.</p>
+
+<h2>Qui est responsable de vos données</h2>
+<p>ARCKO Studio, éditeur de l'application NooNoo (identifiant <strong>com.arckostudio.noonoo</strong>). Pour toute question sur vos données, écrivez à <span class="contact">arckocontactpro@gmail.com</span>.</p>
+
+<h2>Les données utilisées par l'application</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Donnée</th><th>À quoi elle sert</th><th>Qui peut la voir</th></tr></thead>
+<tbody>
+<tr><td>Adresse e-mail et mot de passe (via Firebase Authentication)</td><td>Créer votre compte et vous connecter. Le mot de passe n'est jamais visible, même par ARCKO Studio.</td><td>Personne</td></tr>
+<tr><td>Profil professionnel : nom de la MAM ou pseudo, prénoms ou pseudos des assmats de l'équipe, commune, nombre de places, spécialités, présentation</td><td>Vous présenter aux autres professionnelles du réseau.</td><td>Les membres de NooNoo</td></tr>
+<tr><td>Publications, commentaires, annonces de matériel (avec photo de l'objet), rendez-vous, remplacements, projets, documents partagés</td><td>Faire fonctionner l'entraide entre professionnelles.</td><td>Les membres de NooNoo</td></tr>
+<tr><td>Messages privés</td><td>Échanger directement avec une autre MAM ou assmat.</td><td>Les participants à la conversation</td></tr>
+<tr><td>Calendrier de travail et plannings d'accueil (prénom ou surnom de l'enfant, horaires d'arrivée et de départ)</td><td>Organiser les journées et les heures de travail.</td><td>Vous et les membres de votre équipe uniquement</td></tr>
+<tr><td>Signalements, décisions de modération et contestations</td><td>Protéger les utilisateurs et respecter la loi (règlement européen sur les services numériques).</td><td>La personne concernée et la modération</td></tr>
+<tr><td>Rayon de recherche et préférences d'affichage</td><td>Adapter l'application à votre secteur.</td><td>Vous seulement</td></tr>
+</tbody></table></div>
+
+<h2>Les enfants accueillis</h2>
+<p>NooNoo est réservée aux professionnelles. Les règles de la communauté interdisent de publier une photo d'enfant, son nom de famille ou une information sur sa santé. Dans le calendrier, nous vous conseillons d'utiliser seulement un prénom, des initiales ou un surnom. Ces plannings ne sont visibles que par votre équipe.</p>
+
+<h2>Pourquoi nous utilisons ces données</h2>
+<ul>
+<li>Pour vous fournir le service que vous demandez en créant votre compte (exécution du contrat).</li>
+<li>Pour la modération et la sécurité du réseau (obligation légale et intérêt légitime).</li>
+</ul>
+
+<h2>Ce que l'application ne fait pas</h2>
+<ul>
+<li>Elle n'affiche pas de publicité et n'utilise pas d'identifiant publicitaire.</li>
+<li>Elle ne lit ni vos contacts, ni votre position GPS, ni votre micro. Les photos ne sont prises que si vous en ajoutez une vous-même.</li>
+<li>Elle ne vend pas vos données et ne les partage avec aucun tiers à des fins commerciales.</li>
+</ul>
+
+<h2>Où sont stockées les données</h2>
+<p>Les données sont hébergées par Google avec les services Firebase (Authentication et Cloud Firestore). La base de données est située à Paris (région europe-west9). Google agit comme prestataire technique ; certains traitements techniques liés à l'authentification peuvent avoir lieu hors de l'Union européenne, avec les garanties prévues par le RGPD. Conditions de Firebase : <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>. Les échanges entre l'application et les serveurs sont chiffrés.</p>
+
+<h2>Combien de temps elles sont conservées</h2>
+<p>Vos données sont conservées tant que votre compte existe. Quand vous supprimez votre compte, vos données sont supprimées dans les conditions décrites sur la page <a href="suppression-compte.html">Suppression du compte</a>. Les décisions de modération peuvent être conservées jusqu'à 6 mois pour permettre une contestation.</p>
+
+<h2>Vos droits</h2>
+<p>Vous pouvez demander à tout moment l'accès à vos données, leur correction, leur suppression, leur export, ou vous opposer à leur utilisation, en écrivant à <span class="contact">arckocontactpro@gmail.com</span>. Pour supprimer votre compte, suivez la page <a href="suppression-compte.html">Suppression du compte</a>. Vous pouvez aussi adresser une réclamation à la CNIL (<a href="https://www.cnil.fr">cnil.fr</a>).</p>
+
+<h2>Public</h2>
+<p>NooNoo s'adresse aux professionnelles de la petite enfance majeures. L'application n'est pas destinée aux enfants.</p>
+
+<h2>Modifications</h2>
+<p>Cette politique peut évoluer avec l'application. La date de mise à jour en haut de la page indique la dernière version.</p>
+
+<footer>NooNoo · ARCKO Studio · <a href="mailto:arckocontactpro@gmail.com">arckocontactpro@gmail.com</a></footer>
+</main>
+</body>
+</html>
