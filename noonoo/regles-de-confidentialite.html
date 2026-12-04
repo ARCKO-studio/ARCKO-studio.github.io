@@ -48,7 +48,7 @@
 <tbody>
 <tr><td>Adresse e-mail et mot de passe (via Firebase Authentication)</td><td>Créer votre compte et vous connecter. Le mot de passe n'est jamais visible, même par ARCKO Studio.</td><td>Personne</td></tr>
 <tr><td>Profil professionnel : nom de la MAM ou pseudo, prénoms ou pseudos des assmats de l'équipe, commune, nombre de places, spécialités, présentation</td><td>Vous présenter aux autres professionnelles du réseau.</td><td>Les membres de NooNoo</td></tr>
-<tr><td>Publications, commentaires, annonces de matériel (avec photo de l'objet), rendez-vous, remplacements, projets, documents partagés</td><td>Faire fonctionner l'entraide entre professionnelles.</td><td>Les membres de NooNoo</td></tr>
+<tr><td>Publications, commentaires, annonces de matériel (avec photo de l'objet), rendez-vous, remplacements, projets, documents partagés, numéros utiles de structures (relais petite enfance, centres sociaux…)</td><td>Faire fonctionner l'entraide entre professionnelles.</td><td>Les membres de NooNoo</td></tr>
 <tr><td>Messages privés</td><td>Échanger directement avec une autre MAM ou assmat.</td><td>Les participants à la conversation</td></tr>
 <tr><td>Calendrier de travail et plannings d'accueil (prénom ou surnom de l'enfant, horaires d'arrivée et de départ)</td><td>Organiser les journées et les heures de travail.</td><td>Vous et les membres de votre équipe uniquement</td></tr>
 <tr><td>Signalements, décisions de modération et contestations</td><td>Protéger les utilisateurs et respecter la loi (règlement européen sur les services numériques).</td><td>La personne concernée et la modération</td></tr>
@@ -73,7 +73,7 @@
 </ul>
 
 <h2>Où sont stockées les données</h2>
-<p>Les données sont hébergées par Google avec les services Firebase (Authentication et Cloud Firestore). La base de données est située à Paris (région europe-west9). Google agit comme prestataire technique ; certains traitements techniques liés à l'authentification peuvent avoir lieu hors de l'Union européenne, avec les garanties prévues par le RGPD. Les recherches de communes passent par le service public geo.api.gouv.fr (État français), sans donnée personnelle. Conditions de Firebase : <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>. Les échanges entre l'application et les serveurs sont chiffrés.</p>
+<p>Les données sont hébergées par Google avec les services Firebase (Authentication et Cloud Firestore). La base de données est située à Paris (région europe-west9). Google agit comme prestataire technique ; certains traitements techniques liés à l'authentification peuvent avoir lieu hors de l'Union européenne, avec les garanties prévues par le RGPD. Les recherches de communes passent par le service public geo.api.gouv.fr, et l'onglet Infos locales interroge l'Annuaire de l'administration (service-public.gouv.fr) : ces deux services de l'État ne reçoivent que le nom de la commune, aucune donnée personnelle. Conditions de Firebase : <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>. Les échanges entre l'application et les serveurs sont chiffrés.</p>
 
 <h2>Combien de temps elles sont conservées</h2>
 <p>Vos données sont conservées tant que votre compte existe. Quand vous supprimez votre compte, vos données sont supprimées dans les conditions décrites sur la page <a href="suppression-compte.html">Suppression du compte</a>. Les décisions de modération peuvent être conservées jusqu'à 6 mois pour permettre une contestation.</p>
